@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{font-family:Vazirmatn,Tahoma,sans-serif;color:#edf3ff;background:#0b1220}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#1d3556 0,transparent 34%),#0b1220;min-height:100vh}
+.app{width:min(100%,560px);margin:auto;padding:22px 17px 36px}
+header,.brand{display:flex;align-items:center;justify-content:space-between}.brand{justify-content:flex-start;gap:12px}
+.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#28d7a0,#1688e8);display:grid;place-items:center;font-weight:800;color:#071523}
+h1{font-size:19px;margin:0}header p,.intro p{margin:3px 0 0;color:#9eacc2;font-size:12px}
+.online{font-size:11px;color:#55e0b0;border:1px solid #23664f;border-radius:30px;padding:5px 11px}
+.intro{padding:34px 3px 20px}.eyebrow{color:#55d9ad;font-size:12px}.intro h2{font-size:25px;margin:8px 0}.intro p{font-size:13px;line-height:2}
+.panel{background:#141f31;border:1px solid #27364c;border-radius:20px;padding:18px;margin-bottom:15px;box-shadow:0 12px 35px #0002}
+.upload{border:1.5px dashed #45617d;border-radius:16px;min-height:145px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;cursor:pointer;background:#18283b}
+.upload-icon{font-size:29px;color:#55d9ad}.upload small,.hint{color:#94a5bc;font-size:11px}
+#preview{width:100%;max-height:250px;object-fit:contain;border-radius:12px;margin-top:12px;background:#0b1220}
+.field-label{display:block;font-size:12px;color:#b8c6d9;margin:17px 0 7px}
+select,input:not([type=file]){width:100%;padding:13px;border-radius:11px;border:1px solid #34465f;background:#0e1929;color:#f2f6ff;font:inherit;font-size:13px;outline:none}
+button{width:100%;padding:14px;margin-top:19px;border:0;border-radius:12px;background:linear-gradient(90deg,#21bd91,#168bdc);color:#061722;font:700 15px Vazirmatn;cursor:pointer}
+button:disabled{opacity:.4;cursor:not-allowed}.hint{line-height:1.9;margin-bottom:0}
+.result h3{margin:0 0 10px;font-size:16px}.result p{font-size:13px;color:#aab8ca;line-height:2;white-space:pre-wrap}
+#output{font-size:13px;line-height:2;white-space:pre-wrap;color:#e5efff}
+footer{text-align:center;color:#718198;font-size:10px;padding:8px}
